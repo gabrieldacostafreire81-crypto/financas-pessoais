@@ -1,0 +1,1 @@
+create unique index usuario_unico on usuario ((true));
